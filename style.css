@@ -2,26 +2,41 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: rgb(183, 197, 236);
+
+    background-image: url("images/download.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    padding-top: 65px;
 }
 
 /* navigation bar */
-nav {
-    background-color: #7b8fd3;
-    padding: 20px;
-    text-align: center;
-    flex-wrap: wrap;
+
+.portfolio-navbar {
+    background-color: #494779;
+    padding: 12px 0;
+    z-index: 1030;
 }
 
-nav a {
+.portfolio-navbar .nav-link {
     color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-size: 16px;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-nav a:hover {
-    color: skyblue;
+.portfolio-navbar .nav-link:hover {
+    color: #919edf;
+}
+
+.portfolio-navbar .navbar-toggler {
+    border-color: white;
+}
+
+.portfolio-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
 }
 
 /* main content */
@@ -30,16 +45,16 @@ main {
 }
 
 h1 {
-    color: #222;
+    color: #fff5f5;
 }
 
 p {
-    color: #555;
+    color: #f0ebeb;
     line-height: 1.6;
 }
 
 .page-title {
-    color: black;
+    color: rgb(250, 246, 246);
     font-family: 'Times New Roman', Times, serif;
     font-size: 52px;
     text-align: center;
@@ -66,7 +81,7 @@ p {
 }
 
 .my-name {
-    color: #6A5ACD;
+    color: #b1a6f5;
     font-family: Georgia, serif;
     font-size: 32px;
     font-weight: bold;
@@ -74,7 +89,7 @@ p {
 
 .more-button {
     display: inline-block;
-    background-color: #6A5ACD;
+    background-color:  #7b72ba;
     color: white;
     text-decoration: none;
     padding: 12px 25px;
@@ -87,7 +102,7 @@ p {
 }
 /* favorite section */
 .fave {
-    color: black;
+    color: rgb(251, 251, 255);
     font-family: 'Times New Roman', Times, serif;
     font-size: 52px;
     text-align: center;
@@ -108,7 +123,7 @@ p {
 }
 
 .music-list h2 {
-    color: #6A5ACD;
+    color: #8a81bd;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 25px;
     font-weight: 800;
@@ -116,6 +131,7 @@ p {
 
 .music-list ul {
     padding-left: 25px;
+
 }
 
 .music-list li {
@@ -123,6 +139,7 @@ p {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 18px;
     font-weight: 500;
+    color: #b1a6f5;
 }
 
 .album-collage {
@@ -139,20 +156,6 @@ p {
     border-radius: 10px;
 }
 
-/* home button on favorite page */
-.home-button {
-    display: inline-block;
-    background-color: #6A5ACD;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 8px;
-    margin-top: 20px;
-}
-
-.home-button:hover {
-    background-color: #483D8B;
-}
 /* movie section */
 .movie-collage {
     width: 30%;
@@ -181,7 +184,7 @@ p {
 }
 
 .movie-list h2 {
-    color: #6A5ACD;
+    color: #7b72ba;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 25px;
     font-weight: 800;
@@ -189,6 +192,7 @@ p {
 
 .movie-list ul {
     padding-left: 25px;
+    color: #b1a6f5;
 }
 
 .movie-list li {
@@ -225,7 +229,7 @@ p {
 }
 
 .food-list h2 {
-    color: #6A5ACD;
+    color: #7b72ba;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 25px;
     font-weight: 800;
@@ -233,6 +237,7 @@ p {
 
 .food-list ul {
     padding-left: 25px;
+    color: #b1a6f5;
 }
 
 .food-list li {
@@ -313,7 +318,7 @@ p {
 }
 
 .journey-container {
-    background-color: #dce2f5;
+    background-color: #ced5ee;
     width: 75%;
     margin: 30px auto;
     padding: 40px;
@@ -321,7 +326,7 @@ p {
 }
 
 .journey-card {
-    background-color: white;
+    background-color: rgb(126, 135, 189);
     padding: 25px;
     margin: 25px auto;
     border-radius: 15px;
@@ -335,13 +340,13 @@ p {
 }
 
 .journey-number {
-    color: #6A5ACD;
+    color: #6052bc;
     font-size: 20px;
     font-weight: bold;
 }
 
 .journey-card h2 {
-    color: #6A5ACD;
+    color: #574d98;
     font-family: Georgia, serif;
 }
 
@@ -406,7 +411,7 @@ p {
 }
 
 .about-card {
-    background-color: white;
+    background-color: rgb(126, 135, 189);
     padding: 25px;
     border-radius: 15px;
     text-align: center;
@@ -421,7 +426,7 @@ p {
 }
 
 .about-card h2 {
-    color: #6A5ACD;
+    color: #574d98;
     font-family: Georgia, serif;
     font-size: 22px;
 }
@@ -443,7 +448,7 @@ p {
 }
 
 .pet-card {
-    background-color: white;
+    background-color:rgb(126, 135, 189);
     padding: 20px;
     border-radius: 15px;
     text-align: center;
@@ -468,14 +473,14 @@ p {
 }
 
 .pet-card h2 {
-    color: #6A5ACD;
+    color:#574d98;
     font-family: Georgia, serif;
 }
 
 /* instagram section */
 
 .instagram-card {
-    background-color: white;
+    background-color: rgb(126, 135, 189);
     text-align: center;
     padding: 30px;
     border-radius: 15px;
@@ -483,7 +488,7 @@ p {
 }
 
 .instagram-card h2 {
-    color: #6A5ACD;
+    color: #574d98;
     font-family: Georgia, serif;
 }
 /* MOBILE RESPONSIVENESS🥹 */
